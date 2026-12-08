@@ -1,28 +1,6 @@
 [
   {
     "signal_id": "hn-maxitem",
-    "normalized_value": 50384575,
-    "unit": "items",
-    "source_name": "Hacker News (Firebase API)",
-    "source_url": "https://hacker-news.firebaseio.com/v0/maxitem.json",
-    "source_time": "2026-11-05T21:17:38.000Z",
-    "fetched_at": "2026-11-05T21:17:38.352Z",
-    "record_timezone": "Asia/Seoul",
-    "record_date": "2026-11-06"
-  },
-  {
-    "signal_id": "hn-maxitem",
-    "normalized_value": 50398165,
-    "unit": "items",
-    "source_name": "Hacker News (Firebase API)",
-    "source_url": "https://hacker-news.firebaseio.com/v0/maxitem.json",
-    "source_time": "2026-11-06T20:39:19.000Z",
-    "fetched_at": "2026-11-06T20:39:19.751Z",
-    "record_timezone": "Asia/Seoul",
-    "record_date": "2026-11-07"
-  },
-  {
-    "signal_id": "hn-maxitem",
     "normalized_value": 50407136,
     "unit": "items",
     "source_name": "Hacker News (Firebase API)",
@@ -339,5 +317,16 @@
     "fetched_at": "2026-12-06T22:11:02.407Z",
     "record_timezone": "Asia/Seoul",
     "record_date": "2026-12-07"
+  },
+  {
+    "signal_id": "hn-maxitem",
+    "normalized_value": 50804035,
+    "unit": "items",
+    "source_name": "Hacker News (Firebase API)",
+    "source_url": "https://hacker-news.firebaseio.com/v0/maxitem.json",
+    "source_time": "2026-12-08T03:54:01.000Z",
+    "fetched_at": "2026-12-08T03:54:01.404Z",
+    "record_timezone": "Asia/Seoul",
+    "record_date": "2026-12-08"
   }
 ]
